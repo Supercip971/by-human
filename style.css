@@ -7,11 +7,9 @@
 article {
     padding-top: 4ch;
     padding-bottom: 4ch;
-    padding-left: 1ch;
-    padding-right: 1ch;
 
-    margin: auto; 
-    max-width: 65ch; 
+    margin: auto;
+    max-width: 65ch;
 
   font-family: "Google Sans", sans-serif;
   font-optical-sizing: auto;
