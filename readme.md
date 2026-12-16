@@ -9,7 +9,7 @@
 </a>
 <h1>Made by Human, not by Gen-AI</h1>
 
-[Website](https://www.by-human.net) | [Github](https://github.com/Supercip971/by-human) | [CC0 Licensed](https://github.com/Supercip971/by-human/blob/main/LICENSE) | [Projects](https://www.by-human.net/projects)
+[Website](https://www.by-human.net) | [Github](https://github.com/Supercip971/by-human) | [CC0 Licensed](https://github.com/Supercip971/by-human/blob/main/LICENSE) | [Projects](https://www.by-human.net/projects.html)
 </div>
 
 This is a repository that aims to provide a **collection of badges to symbolize** that you didn't use generative AI (notably LLMs) for the creation of your project. By using this, you are expected to ensure that AI-generated code makes up less than 1% of the total written lines of code in your project. You can use the badge only if you ask for _assistance like a smart grepper._
