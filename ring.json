@@ -1,0 +1,16 @@
+[
+  {
+    "name": "By Human",
+    "description": "A website showing the art of doing things by humans",
+    "kind": "Website",
+    "link": "https://www.by-human.net/",
+    "source": "https://codeberg.org/by-human/website"
+  },
+  {
+    "name": "WingOS",
+    "description": "A little 64 bit microkernel based operating system written from scratch in C++",
+    "kind": "OSDEV",
+    "link": "https://www.wingos.org",
+    "source": "https://codeberg.org/cyp/WingOS"
+  }
+]

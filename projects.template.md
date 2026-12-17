@@ -25,17 +25,6 @@ Anybody who feel like their project falls under the "by-human" categorization ca
     </tr>
   </thead>
   <tbody>
-    <tr>
-      <td><a href="https://codeberg.org/by-human/website/">By Human</a></td>
-      <td>This webpage</td>
-      <td><a href="https://codeberg.org/by-human/website/">GitHub</a></td>
-      <td>Web</td>
-    </tr>
-    <tr>
-      <td><a href="https://codeberg.org/cyp/WingOS/">WingOS</a></td>
-      <td>A little 64 bit microkernel based operating system written from scratch in C++</td>
-      <td><a href="https://www.wingos.org/">Website</a></td>
-      <td>OSDEV</td>
-    </tr>
+     <!-- __RING__ --> 
   </tbody>
 </table>
