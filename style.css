@@ -17,3 +17,11 @@ article {
   font-variation-settings:
     "GRAD" 0;
 }
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5ch;
+  padding: 1ch;
+  border: 1px solid #ccc;
+}

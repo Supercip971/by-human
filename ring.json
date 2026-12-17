@@ -12,5 +12,12 @@
     "kind": "OSDEV",
     "link": "https://www.wingos.org",
     "source": "https://codeberg.org/cyp/WingOS"
+  },
+  {
+    "name": "Cyp",
+    "description": "A personal website with a blog",
+    "kind": "Personal",
+    "link": "https://cyp.sh",
+    "source": "https://github.com/cyp/website"
   }
 ]
