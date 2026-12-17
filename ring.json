@@ -19,5 +19,19 @@
     "kind": "Personal",
     "link": "https://cyp.sh",
     "source": "https://github.com/cyp/website"
+  },
+  {
+    "name": "StupidOS",
+    "description": "32-bit Operating System written in x86 assembly.",
+    "kind": "OSDEV",
+    "link": "https://stupidos.d0p1.eu/",
+    "source": "https://git.cute.engineering/d0p1/StupidOS"
+  },
+  {
+    "name": "DEVSE",
+    "description": "A french community about low level/operating system programming",
+    "kind": "Community",
+    "link": "https://discord.com/invite/3XjkM6q",
+    "source": null
   }
 ]
