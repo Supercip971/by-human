@@ -49,7 +49,7 @@ You can copy paste code to your repository or directly use the logos in your pro
 
 [Project name] is made by **Humans**, and not by a generative AI.
 
-More information can be linked to the [by-human](https://github.com/Supercip971/by-human) repository.
+More information can be linked to the [by-human](https://codeberg.org/by-human/website) repository.
 ```
 
 ## Made by human
