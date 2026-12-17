@@ -30,7 +30,7 @@ AI should not be used in the project to generate code. It can instead be used as
 
 Every time you use an AI to help you think, it must be reviewed by a Human. You must also take responsibility of the elements the AI generated or told you.
 
-**Note that AI should be used sparingly and only after a Human was unable to provide a quick solution/alternative**. You should always take into consideration the output of the AI and the consumption of energy & ecological footprint before using it.
+**Note that AI should be used sparingly and only after a Human was unable to provide a quick solution/alternative**. You should always take into consideration the output of the AI and the consumption of energy & ecological footprint before using it, and avoid it if possible. The goal is always to reduce the use of AI in codebases and aim at 0% LLM usage.  
 
 # Badge usage
 
