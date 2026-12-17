@@ -1,15 +1,15 @@
 <div align="center">
-<a href="https://github.com/Supercip971/by-human">
+<a href="https://codeberg.org/by-human/website">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Supercip971/by-human/main/transparent-light.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Supercip971/by-human/main/transparent-dark.svg">
-  <img height="96" alt="Made by human, not by gen AI badge" src="https://raw.githubusercontent.com/Supercip971/by-human/main/transparent-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://codeberg.org/by-human/website/raw/branch/main/transparent-light.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://codeberg.org/by-human/website/raw/branch/main/transparent-dark.svg">
+  <img height="96" alt="Made by human, not by gen AI badge" src="https://codeberg.org/by-human/website/raw/branch/main/transparent-light.svg">
 </picture>
 
 </a>
 <h1>Made by Human, not by Gen-AI</h1>
 
-[Website](https://www.by-human.net) | [Github](https://github.com/Supercip971/by-human) | [CC0 Licensed](https://github.com/Supercip971/by-human/blob/main/LICENSE) | [Projects](https://www.by-human.net/projects.html)
+[Website](https://www.by-human.net) | [Codeberg](https://codeberg.org/by-human/website/) | [CC0 Licensed](https://codeberg.org/by-human/website/src/branch/main/LICENSE) | [Projects](https://www.by-human.net/projects.html)
 </div>
 
 This is a repository that aims to provide a **collection of badges to symbolize** that you didn't use generative AI (notably LLMs) for the creation of your project. By using this, you are expected to ensure that AI-generated code makes up less than 1% of the total written lines of code in your project. You can use the badge only if you ask for _assistance like a smart grepper._
@@ -39,11 +39,11 @@ You can copy paste code to your repository or directly use the logos in your pro
 ```md
 ## Made by human
 
-<a href="https://github.com/Supercip971/by-human">
+<a href="https://by-human.net/">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Supercip971/by-human/main/transparent-light.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Supercip971/by-human/main/transparent-dark.svg">
-  <img height="96" align="right" alt="Made by humand, not by gen AI badge" src="https://raw.githubusercontent.com/Supercip971/by-human/main/transparent-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://codeberg.org/by-human/website/raw/branch/main/transparent-light.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://codeberg.org/by-human/website/raw/branch/main/transparent-dark.svg">
+  <img height="96" align="right" alt="Made by humand, not by gen AI badge" src="https://codeberg.org/by-human/website/raw/branch/main/transparent-light.svg">
 </picture>
 </a>
 
@@ -54,17 +54,17 @@ More information can be linked to the [by-human](https://github.com/Supercip971/
 
 ## Made by human
 
-<a href="https://github.com/Supercip971/by-human">
+<a href="https://by-human.net/">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Supercip971/by-human/main/transparent-light.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Supercip971/by-human/main/transparent-dark.svg">
-  <img height="96" align="right" alt="Made by human, not by gen AI badge" src="https://raw.githubusercontent.com/Supercip971/by-human/main/transparent-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://codeberg.org/by-human/website/raw/branch/main/transparent-light.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://codeberg.org/by-human/website/raw/branch/main/transparent-dark.svg">
+  <img height="96" align="right" alt="Made by human, not by gen AI badge" src="https://codeberg.org/by-human/website/raw/branch/main/transparent-light.svg">
 </picture>
 </a>
 
 [Project name] is made by **Humans**, and not by a generative AI.
 
-More information can be linked to the [by-human](https://github.com/Supercip971/by-human) repository.
+More information can be linked to the [by-human](https://codeberg.org/by-human/website) repository.
 
 ## Raw badges
 
@@ -86,10 +86,10 @@ More information can be linked to the [by-human](https://github.com/Supercip971/
             transparent-light.svg
         </td>
 		<td>
-			<img width="306" alt="transparent dark mode" src="https://raw.githubusercontent.com/Supercip971/by-human/main/transparent-dark.svg">
+			<img width="306" alt="transparent dark mode" src="https://codeberg.org/by-human/website/raw/branch/main/transparent-dark.svg">
 		</td>
 		<td>
-			<img width="306" alt="transparent-light" src="https://raw.githubusercontent.com/Supercip971/by-human/main/transparent-light.svg">
+			<img width="306" alt="transparent-light" src="https://codeberg.org/by-human/website/raw/branch/main/transparent-light.svg">
 		</td>
 	</tr>
     <tr>
@@ -98,10 +98,10 @@ More information can be linked to the [by-human](https://github.com/Supercip971/
             transparent-slim-light.svg 
         </td>
 		<td>
-			<img width="306" alt="transparent dark mode" src="https://raw.githubusercontent.com/Supercip971/by-human/main/transparent-slim-dark.svg">
+			<img width="306" alt="transparent dark mode" src="https://codeberg.org/by-human/website/raw/branch/main/transparent-slim-dark.svg">
 		</td>
 		<td>
-			<img width="306" alt="transparent-light" src="https://raw.githubusercontent.com/Supercip971/by-human/main/transparent-slim-light.svg">
+			<img width="306" alt="transparent-light" src="https://codeberg.org/by-human/website/raw/branch/main/transparent-slim-light.svg">
 		</td>
 	</tr>
       <tr>
@@ -109,10 +109,10 @@ More information can be linked to the [by-human](https://github.com/Supercip971/
             filled-dark.svg + filled-light.svg
         </td>
 		<td>
-			<img width="306" alt="filled dark mode" src="https://raw.githubusercontent.com/Supercip971/by-human/main/filled-dark.svg">
+			<img width="306" alt="filled dark mode" src="https://codeberg.org/by-human/website/raw/branch/main/filled-dark.svg">
 		</td>
 		<td>
-			<img width="306" alt="filled-light" src="https://raw.githubusercontent.com/Supercip971/by-human/main/filled-light.svg">
+			<img width="306" alt="filled-light" src="https://codeberg.org/by-human/website/raw/branch/main/filled-light.svg">
 		</td>
 	</tr>
     <tr>
@@ -120,10 +120,10 @@ More information can be linked to the [by-human](https://github.com/Supercip971/
             filled-slim-dark.svg + filled-slim-light.svg
         </td>
 		<td>
-			<img width="306" alt="filled dark mode" src="https://raw.githubusercontent.com/Supercip971/by-human/main/filled-slim-dark.svg">
+			<img width="306" alt="filled dark mode" src="https://codeberg.org/by-human/website/raw/branch/main/filled-slim-dark.svg">
 		</td>
 		<td>
-			<img width="306" alt="filled-light" src="https://raw.githubusercontent.com/Supercip971/by-human/main/filled-slim-light.svg">
+			<img width="306" alt="filled-light" src="https://codeberg.org/by-human/website/raw/branch/main/filled-slim-light.svg">
 		</td>
 	</tr>
     <tr>

@@ -1,5 +1,8 @@
 {
   "dependencies": {
     "singlemd": "^0.0.4"
+  },
+  "devDependencies": {
+    "netlify-cli": "^27.29.0"
   }
 }
