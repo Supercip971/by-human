@@ -1,5 +1,7 @@
 node_modules/
 package-lock.json
 index.html
+readme.html
 projects.html
+projects.md
 .netlify
