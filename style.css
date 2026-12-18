@@ -5,13 +5,14 @@
 
 
 .projects-table {
-    position: absolute;
+    position: absolute ;
+    display: inline !important;
     left: 0;
     right: 0;
     padding-left: 3ch;
     padding-right: 3ch;
     border-collapse: collapse;
-    max-width: 150ch;
+    max-width: 135ch;
     margin: auto;
     padding-bottom: 3ch;
 }
