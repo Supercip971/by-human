@@ -37,6 +37,7 @@
   {
     "name": "Sleepy Monax",
     "description": "I am a software engineer and I love building things like operating systems, compilers, tools, and web engines.",
+    "kind": "Personal",
     "link": "https://smnx.sh",
     "source": null
   }
