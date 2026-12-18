@@ -1,9 +1,9 @@
 <div align="center">
 <a href="https://codeberg.org/by-human/website">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://codeberg.org/by-human/website/raw/branch/main/transparent-light.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://codeberg.org/by-human/website/raw/branch/main/transparent-dark.svg">
-  <img height="96" alt="Made by human, not by gen AI badge" src="https://codeberg.org/by-human/website/raw/branch/main/transparent-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://by-human.net/transparent-light.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://by-human.net/transparent-dark.svg">
+  <img height="96" alt="Made by human, not by gen AI badge" src="https://by-human.net/transparent-light.svg">
 </picture>
 
 </a>
@@ -48,7 +48,7 @@ If you don't have a codeberg account, you can still fill this form. Note: you ca
 
 # Projects
 
-<table>
+<table class="projects-table">
   <thead>
     <tr>
       <th>Project</th>

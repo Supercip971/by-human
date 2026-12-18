@@ -1,9 +1,9 @@
 <div align="center">
 <a href="https://codeberg.org/by-human/website">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://codeberg.org/by-human/website/raw/branch/main/transparent-light.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://codeberg.org/by-human/website/raw/branch/main/transparent-dark.svg">
-  <img height="96" alt="Made by human, not by gen AI badge" src="https://codeberg.org/by-human/website/raw/branch/main/transparent-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://by-human.net/transparent-light.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://by-human.net/transparent-dark.svg">
+  <img height="96" alt="Made by human, not by gen AI badge" src="https://by-human.net/transparent-light.svg">
 </picture>
 
 </a>
@@ -41,9 +41,9 @@ You can copy paste code to your repository or directly use the logos in your pro
 
 <a href="https://by-human.net/">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://codeberg.org/by-human/website/raw/branch/main/transparent-light.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://codeberg.org/by-human/website/raw/branch/main/transparent-dark.svg">
-  <img height="96" align="right" alt="Made by humand, not by gen AI badge" src="https://codeberg.org/by-human/website/raw/branch/main/transparent-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://by-human.net/transparent-light.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://by-human.net/transparent-dark.svg">
+  <img height="96" align="right" alt="Made by humand, not by gen AI badge" src="https://by-human.net/transparent-light.svg">
 </picture>
 </a>
 
@@ -52,13 +52,15 @@ You can copy paste code to your repository or directly use the logos in your pro
 More information can be linked to the [by-human](https://codeberg.org/by-human/website) repository.
 ```
 
+> Note: you can choose to source the icons from the website or push them and insert them into your repository ! 
+
 ## Made by human
 
 <a href="https://by-human.net/">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://codeberg.org/by-human/website/raw/branch/main/transparent-light.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://codeberg.org/by-human/website/raw/branch/main/transparent-dark.svg">
-  <img height="96" align="right" alt="Made by human, not by gen AI badge" src="https://codeberg.org/by-human/website/raw/branch/main/transparent-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://by-human.net/transparent-light.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://by-human.net/transparent-dark.svg">
+  <img height="96" align="right" alt="Made by human, not by gen AI badge" src="https://by-human.net/transparent-light.svg">
 </picture>
 </a>
 
@@ -86,10 +88,10 @@ More information can be linked to the [by-human](https://codeberg.org/by-human/w
             transparent-light.svg
         </td>
 		<td>
-			<img width="306" alt="transparent dark mode" src="https://codeberg.org/by-human/website/raw/branch/main/transparent-dark.svg">
+			<img width="306" alt="transparent dark mode" src="https://by-human.net/transparent-dark.svg">
 		</td>
 		<td>
-			<img width="306" alt="transparent-light" src="https://codeberg.org/by-human/website/raw/branch/main/transparent-light.svg">
+			<img width="306" alt="transparent-light" src="https://by-human.net/transparent-light.svg">
 		</td>
 	</tr>
     <tr>
@@ -98,10 +100,10 @@ More information can be linked to the [by-human](https://codeberg.org/by-human/w
             transparent-slim-light.svg 
         </td>
 		<td>
-			<img width="306" alt="transparent dark mode" src="https://codeberg.org/by-human/website/raw/branch/main/transparent-slim-dark.svg">
+			<img width="306" alt="transparent dark mode" src="https://by-human.net/transparent-slim-dark.svg">
 		</td>
 		<td>
-			<img width="306" alt="transparent-light" src="https://codeberg.org/by-human/website/raw/branch/main/transparent-slim-light.svg">
+			<img width="306" alt="transparent-light" src="https://by-human.net/transparent-slim-light.svg">
 		</td>
 	</tr>
       <tr>
@@ -109,10 +111,10 @@ More information can be linked to the [by-human](https://codeberg.org/by-human/w
             filled-dark.svg + filled-light.svg
         </td>
 		<td>
-			<img width="306" alt="filled dark mode" src="https://codeberg.org/by-human/website/raw/branch/main/filled-dark.svg">
+			<img width="306" alt="filled dark mode" src="https://by-human.net/filled-dark.svg">
 		</td>
 		<td>
-			<img width="306" alt="filled-light" src="https://codeberg.org/by-human/website/raw/branch/main/filled-light.svg">
+			<img width="306" alt="filled-light" src="https://by-human.net/filled-light.svg">
 		</td>
 	</tr>
     <tr>
@@ -120,10 +122,10 @@ More information can be linked to the [by-human](https://codeberg.org/by-human/w
             filled-slim-dark.svg + filled-slim-light.svg
         </td>
 		<td>
-			<img width="306" alt="filled dark mode" src="https://codeberg.org/by-human/website/raw/branch/main/filled-slim-dark.svg">
+			<img width="306" alt="filled dark mode" src="https://by-human.net/filled-slim-dark.svg">
 		</td>
 		<td>
-			<img width="306" alt="filled-light" src="https://codeberg.org/by-human/website/raw/branch/main/filled-slim-light.svg">
+			<img width="306" alt="filled-light" src="https://by-human.net/filled-slim-light.svg">
 		</td>
 	</tr>
     <tr>
